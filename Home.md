@@ -1,0 +1,3 @@
+## Chicken coop wiki
+
+The present project is a digital condition monitoring system of a chicken coop, using a Raspberry Pi and different Arduino micro controllers. The aim is to set up a system which allows the user to monitor parameters such as temperature, humidity, food and water level, lights, etc., via a webpage or potentially an Android app. Initially the intent is to set up a passive monitoring system, as a proof of concept, which can be extended to an active system that controls doors, lights, etc.
